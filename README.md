@@ -15,6 +15,14 @@
 
 ## How to install
 
+**Note:** COPR packages require rebuilding for newer Fedora releases. If you encounter dependency conflicts on Fedora 37+, please build from source:
+
+```bash
+git clone https://github.com/avimehenwal/git-insight.git
+sudo cp src/main.sh /usr/local/bin/git-insight && sudo chmod +x /usr/local/bin/git-insight
+sudo dnf install python3-termgraph
+```
+
 ```bash
 sudo dnf copr enable avimehenwal/git-insight
 sudo dnf install git-insight
